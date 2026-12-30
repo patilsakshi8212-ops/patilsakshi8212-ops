@@ -22,8 +22,7 @@ I'm a Computer Science graduate passionate about software development and buildi
 
 1. **Student Management System API** – ASP.NET Core Web API, ADO.NET and SQL Server.
 2. **Credit Card Fraud Detection** – Python and Machine Learning.
-3. **Unique Event** – Event Decoration Booking App using Flutter and Firebase.
-4. **GetPractice** – Git and GitHub practice repository.
+3. **GetPractice** – Git and GitHub practice repository.
 
 ### 📫 Connect With Me
 
